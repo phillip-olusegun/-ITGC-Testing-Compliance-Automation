@@ -34,8 +34,16 @@ The planned automated assessments will generate structured results classified as
 
 ## Deliverable
 
-- ITGC Testing Workbook — prepared, pending upload.
-- All assessment results remain pending technical implementation.
+## Deliverable
+
+[ITGC Testing Workbook](../workbook/ITGC_Test_book.xlsx)
+
+The workbook contains the Risk and Control Matrix,
+design and operating effectiveness test procedures,
+automated test register, evidence register, findings
+log and assessment dashboard.
+
+Assessment results remain pending technical implementation.
 
 ## Lessons Learned
 
