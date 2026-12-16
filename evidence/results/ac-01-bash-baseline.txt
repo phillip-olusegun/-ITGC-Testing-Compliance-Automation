@@ -1,0 +1,5 @@
+Control ID: AC-01
+Test date: Wed Dec 16 20:42:07 UTC 2026
+Expected value: no
+Actual value: prohibit-password
+Result: FAIL
