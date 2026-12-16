@@ -1,0 +1,2 @@
+permitrootlogin prohibit-password
+/etc/ssh/sshd_config:24:Include /etc/ssh/sshd_config.d/*.conf
