@@ -42,6 +42,8 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [ITGC Testing Workbook](workbook/ITGC_Test_book.xlsx)
 - [Phase 2 – Lab Environment Setup](docs/02-lab-environment-setup.md)
 - [Phase 2 – Supporting Evidence](evidence/screenshots/phase-2/)
+- [Phase 3 – Technical Environment Setup](docs/03-technical-environment-setup.md)
+- [Phase 3 – Supporting Evidence](evidence/screenshots/phase-3/)
 
 ## Project Status
 
@@ -50,7 +52,7 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [x] ITGC testing workbook
 - [x] GitHub repository setup
 - [x] AWS lab provisioning
-- [ ] Technical environment setup
+- [x] Technical environment setup
 - [ ] Security configuration assessment
 - [ ] Automated control testing
 - [ ] Findings, exceptions and remediation
