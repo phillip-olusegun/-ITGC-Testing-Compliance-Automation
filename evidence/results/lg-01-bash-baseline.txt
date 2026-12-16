@@ -1,0 +1,6 @@
+Control ID: LG-01
+Test date: Wed Dec 16 20:50:04 UTC 2026
+Installation status: not installed
+Automatic startup status: not-found
+Operational status: inactive
+Result: FAIL
