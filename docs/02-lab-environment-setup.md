@@ -84,4 +84,12 @@ This phase provided practical experience in:
 
 The AWS Linux lab environment was successfully provisioned, accessed and validated. Remote development through VS Code and Bash is operational, providing the foundation for automated ITGC testing and compliance evidence collection.
 
+## 9. Supporting Evidence
+
+Supporting screenshots of AWS provisioning, security configuration,
+SSH authentication, connectivity troubleshooting and Linux environment
+validation are available in the following directory:
+
+[Phase 2 – Infrastructure and Environment Evidence](../evidence/screenshots/phase-2/)
+
 **Status: Completed**
