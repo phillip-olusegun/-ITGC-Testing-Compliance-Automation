@@ -49,7 +49,7 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [x] Control selection and test design
 - [x] ITGC testing workbook
 - [x] GitHub repository setup
-- [ ] AWS lab provisioning
+- [x] AWS lab provisioning
 - [ ] Technical environment setup
 - [ ] Security configuration assessment
 - [ ] Automated control testing
