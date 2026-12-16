@@ -1,4 +1,4 @@
-]633;E;echo "Installation status:";b7438030-8c97-4620-b82f-5984df1eb679]633;CInstallation status:
+Installation status:
 dpkg-query: no packages found matching auditd
 Automatic startup status:
 not-found
