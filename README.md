@@ -40,6 +40,8 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 
 - [Project Planning and Control Design](docs/01-planning-and-control-design.md)
 - [ITGC Testing Workbook](workbook/ITGC_Test_book.xlsx)
+- [Phase 2 – Lab Environment Setup](docs/02-lab-environment-setup.md)
+- [Phase 2 – Supporting Evidence](evidence/screenshots/phase-2/)
 
 ## Project Status
 
