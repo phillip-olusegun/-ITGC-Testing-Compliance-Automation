@@ -44,6 +44,8 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [Phase 2 – Supporting Evidence](evidence/screenshots/phase-2/)
 - [Phase 3 – Technical Environment Setup](docs/03-technical-environment-setup.md)
 - [Phase 3 – Supporting Evidence](evidence/screenshots/phase-3/)
+- [Phase 4 – Security Configuration Assessment](docs/04-security-configuration-assessment.md)
+- [Phase 4 – Technical Audit Evidence](evidence/raw/)
 
 ## Project Status
 
@@ -53,7 +55,7 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [x] GitHub repository setup
 - [x] AWS lab provisioning
 - [x] Technical environment setup
-- [ ] Security configuration assessment
+- [x] Security configuration assessment
 - [ ] Automated control testing
 - [ ] Findings, exceptions and remediation
 - [ ] Project validation and infrastructure cleanup
