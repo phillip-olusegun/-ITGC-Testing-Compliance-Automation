@@ -46,6 +46,10 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [Phase 3 – Supporting Evidence](evidence/screenshots/phase-3/)
 - [Phase 4 – Security Configuration Assessment](docs/04-security-configuration-assessment.md)
 - [Phase 4 – Technical Audit Evidence](evidence/raw/)
+- [Phase 5 – Automated ITGC Testing](docs/05-automated-control-testing.md)
+- [Bash Testing Scripts](scripts/bash/)
+- [Python Testing Scripts](scripts/python/)
+- [Automated Testing Results](evidence/results/)
 
 ## Project Status
 
@@ -56,7 +60,7 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [x] AWS lab provisioning
 - [x] Technical environment setup
 - [x] Security configuration assessment
-- [ ] Automated control testing
+- [x] Automated control testing
 - [ ] Findings, exceptions and remediation
 - [ ] Project validation and infrastructure cleanup
 
