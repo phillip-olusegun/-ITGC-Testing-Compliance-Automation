@@ -43,7 +43,7 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [Phase 3 – Technical Environment Setup](docs/03-technical-environment-setup.md)
 - [Phase 4 – Security Configuration Assessment](docs/04-security-configuration-assessment.md)
 - [Phase 5 – Automated ITGC Testing](docs/05-automated-control-testing.md)
-
+- [Phase 6 – Findings, Exceptions and Remediation](docs/06-findings-and-remediation.md)
 
 
 ## Project Status
@@ -56,7 +56,7 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [x] Technical environment setup
 - [x] Security configuration assessment
 - [x] Automated control testing
-- [ ] Findings, exceptions and remediation
+- [x] Findings, exceptions and remediation
 - [ ] Project validation and infrastructure cleanup
 
 ## Assessment Scope and Limitations

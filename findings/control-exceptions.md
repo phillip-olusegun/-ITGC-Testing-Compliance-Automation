@@ -9,7 +9,10 @@
 - **Technical cause:** SSH relies on its default root login configuration.
 - **Recommendation:** Explicitly configure PermitRootLogin as no.
 - **Owner:** Lab system administrator.
-- **Status:** Open – pending remediation and retesting.
+- **Remediation:** Configured PermitRootLogin as no.
+- **Retest result:** PASS – Bash and Python.
+- **Closure date:** 17 December 2026.
+- **Status:** Closed.
 
 ## F-002 – Linux Audit Logging
 
@@ -20,7 +23,10 @@
 - **Technical cause:** Required auditd package is absent.
 - **Recommendation:** Install, enable and start auditd.
 - **Owner:** Lab system administrator.
-- **Status:** Open – pending remediation and retesting.
+- **Remediation:** Installed auditd and verified its startup configuration and operational status.
+- **Retest result:** PASS – Bash and Python.
+- **Closure date:** 17 December 2026.
+- **Status:** Closed.
 
 ## Assessment Limitation
 
