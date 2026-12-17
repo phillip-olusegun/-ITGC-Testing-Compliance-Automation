@@ -1,0 +1,6 @@
+Control ID: LG-01
+Test date: Thu Dec 17 19:01:08 UTC 2026
+Installation status: install ok installed
+Automatic startup status: enabled
+Operational status: active
+Result: PASS

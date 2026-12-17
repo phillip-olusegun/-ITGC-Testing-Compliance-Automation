@@ -1,0 +1,14 @@
+install ok installed
+enabled
+active
+enabled 1
+failure 1
+pid 100422
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+Thu Dec 17 19:00:02 UTC 2026
