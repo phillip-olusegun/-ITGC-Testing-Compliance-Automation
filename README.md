@@ -47,9 +47,9 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [Phase 4 – Security Configuration Assessment](docs/04-security-configuration-assessment.md)
 - [Phase 4 – Technical Audit Evidence](evidence/raw/)
 - [Phase 5 – Automated ITGC Testing](docs/05-automated-control-testing.md)
-- [Bash Testing Scripts](scripts/bash/)
-- [Python Testing Scripts](scripts/python/)
-- [Automated Testing Results](evidence/results/)
+  - [Bash Testing Scripts](scripts/bash/)
+  - [Python Testing Scripts](scripts/python/)
+  - [Automated Testing Results](evidence/results/)
 
 ## Project Status
 
