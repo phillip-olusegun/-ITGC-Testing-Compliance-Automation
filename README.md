@@ -38,18 +38,13 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 
 ## Project Documentation and Deliverables
 
-- [Project Planning and Control Design](docs/01-planning-and-control-design.md)
-- [ITGC Testing Workbook](workbook/ITGC_Test_book.xlsx)
+- [Phase 1 – Planning and Control Design](docs/01-planning-and-control-design.md)
 - [Phase 2 – Lab Environment Setup](docs/02-lab-environment-setup.md)
-- [Phase 2 – Supporting Evidence](evidence/screenshots/phase-2/)
 - [Phase 3 – Technical Environment Setup](docs/03-technical-environment-setup.md)
-- [Phase 3 – Supporting Evidence](evidence/screenshots/phase-3/)
 - [Phase 4 – Security Configuration Assessment](docs/04-security-configuration-assessment.md)
-- [Phase 4 – Technical Audit Evidence](evidence/raw/)
 - [Phase 5 – Automated ITGC Testing](docs/05-automated-control-testing.md)
-- [Bash Testing Scripts](scripts/bash/)
-- [Python Testing Scripts](scripts/python/)
-- [Automated Testing Results](evidence/results/)
+
+
 
 ## Project Status
 
