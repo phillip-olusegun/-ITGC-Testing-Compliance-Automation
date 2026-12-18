@@ -9,7 +9,7 @@ audit evidence collection and remediation within an AWS Linux environment.
 
 - Designed testing procedures and criteria for 10 ITGCs.
 - Conducted Linux security assessments using Lynis.
-- Developed five foundational Bash and Python scripts.
+- Developed four foundational control testing scripts using Bash and Python, and one Bash script for Lynis report evaluation.
 - Identified, documented and remediated two technical control deficiencies.
 - Successfully validated remediation using automated retesting.
 - Maintained version-controlled audit evidence using Git and GitHub.
