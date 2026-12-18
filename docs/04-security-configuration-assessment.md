@@ -32,7 +32,8 @@ The assessment identified potential weaknesses relating to patch management, SSH
 
 Both controls require remediation and subsequent retesting.
 
-The assessment was limited to point-in-time technical configuration testing. Historical operating effectiveness and named administrator account usage were not independently assessed.
+The assessment was limited to point-in-time technical configuration testing. Historical operating effectiveness 
+and named administrator account usage were not independently assessed.
 
 ## Supporting Evidence
 
@@ -44,7 +45,7 @@ The assessment was limited to point-in-time technical configuration testing. His
 
 - Security scanner results do not automatically establish control effectiveness.
 - Independent testing against predefined criteria can identify additional control deficiencies.
-- Bash can extract and transform technical evidence for compliance assessments.
+- Bash scripting can be used to extract, process and evaluate technical evidence against pre - defined control requirements in order to support automated compliance assessments [audit-ready evidence].
 - Evidence integrity and quality checks are essential to reliable audit conclusions.
 
 ## Outcome
