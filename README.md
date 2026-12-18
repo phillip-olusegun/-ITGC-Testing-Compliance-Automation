@@ -45,6 +45,7 @@ security configuration assessment and compliance automation in AWS.
 - [Phase 5 – Automated ITGC Testing](docs/05-automated-control-testing.md)
 - [Phase 6 – Findings, Exceptions and Remediation](docs/06-findings-and-remediation.md)
 - [Phase 7 – Final Project Validation](docs/07-final-project-validation.md)
+- [Phase 8 – Infrastructure Cleanup](docs/08-infrastructure-cleanup.md)
 
 ## How to Reproduce the Tests
 
@@ -111,4 +112,4 @@ of Bash and Python scripts.
 - [x] Automated ITGC testing
 - [x] Findings, exceptions and remediation
 - [x] Final workbook and portfolio documentation
-- [ ] Infrastructure cleanup
+- [x] Infrastructure cleanup
