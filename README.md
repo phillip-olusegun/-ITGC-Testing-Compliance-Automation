@@ -54,9 +54,11 @@ OpenSSH, Python, Git and Lynis available:
 
 ```bash
 bash scripts/bash/test_ac01.sh
+
 bash scripts/bash/test_lg01.sh
 
 python3 scripts/python/test_ac01.py
+
 python3 scripts/python/test_lg01.py
 ```
 
@@ -64,6 +66,7 @@ Evaluate the existing Lynis assessment extracts:
 
 ```bash
 bash scripts/bash/evaluate_lynis.sh evidence/raw/lynis-baseline-extract.dat
+
 bash scripts/bash/evaluate_lynis.sh evidence/raw/lynis-post-remediation-extract.dat
 ```
 
