@@ -19,12 +19,32 @@ The objective is to integrate traditional IT audit practices with technical cont
 
 Ten ITGCs were selected across access management, change management, backup management, patch management, vulnerability management and audit logging.
 
-Two controls were selected for automation:
+### Selected IT General Controls
 
-| Control ID | Control | Expected State |
+| Control ID | Domain | Control Description |
 |---|---|---|
-| AC-01 | Direct root login over SSH is disabled. | `permitrootlogin no` |
-| LG-01 | Linux audit service is enabled and running. | `auditd` enabled and active |
+| AC-01 | Access Management | Direct root SSH login is disabled; administrators use named accounts. |
+| AC-02 | Access Management | Privileged access is approved before grant. |
+| AC-03 | Access Management | Quarterly access reviews remove inappropriate access. |
+| CM-01 | Change Management | Production changes approved before implementation. |
+| CM-02 | Change Management | Production changes tested before deployment. |
+| BK-01 | Backup Management | Backups performed according to approved schedule. |
+| BK-02 | Backup Management | Backup restoration tests performed periodically. |
+| PM-01 | Patch Management | Security patches applied within established timelines. |
+| VM-01 | Vulnerability Management | Vulnerabilities remediated within agreed SLAs. |
+| LG-01 | Audit Logging | Linux audit service is enabled and running. |
+
+### Controls Selected for Automation
+
+Two controls were selected for automated testing:
+
+| Control ID | Test Requirement | Expected State |
+|---|---|---|
+| AC-01 | Direct root SSH login restriction | `permitrootlogin no` |
+| LG-01 | Linux audit logging service status | `auditd` installed, enabled and active |
+
+AC-01 automated testing was limited to root SSH login restriction.
+The remaining eight controls were documented but not tested.
 
 ## Testing Methodology
 
