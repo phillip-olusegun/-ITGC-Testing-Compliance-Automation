@@ -8,11 +8,11 @@ Prepare the AWS-hosted Ubuntu environment for technical ITGC testing, security c
 
 | Tool | Version | Purpose |
 |---|---|---|
-| Bash | 5.3.9 | Technical control testing and scripting |
+| Bash | 5.3.9 | Linux administration, control testing and evidence automation |
 | Git | 2.53.0 | Version control |
-| Python | 3.14.4 | Compliance automation |
+| Python | 3.14.4 | Automated control testing and compliance assessment |
 | Pip | 25.1.1 | Python package management |
-| Lynis | 3.1.6 | Linux security assessment |
+| Lynis | 3.1.6 | Linux security configuration assessment |
 
 ## Implementation
 
