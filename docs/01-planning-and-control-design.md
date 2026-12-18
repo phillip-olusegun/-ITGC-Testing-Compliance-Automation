@@ -61,7 +61,7 @@ design and operating effectiveness test procedures,
 automated test register, evidence register, findings
 log and assessment dashboard.
 
-Assessment results were later documented in the workbook technical testing, remediation and retesting of the two selected controls were successfully performed.
+Assessment results were subsequently documented in the workbook following the testing, remediation and retesting of the two selected controls.
 
 
 ## Lessons Learned
