@@ -2,17 +2,16 @@
 
 ## Project Overview
 
-This hands-on project integrates traditional IT audit practices with technical control testing and automation within an AWS-hosted Linux environment.
-
-Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on control design and operating effectiveness, repeatable testing procedures, security configuration assessments and automated evidence collection.
+Inspired by the IT Compliance Specialist I role at Jabil, this project
+combines traditional IT auditing with technical control testing,
+security configuration assessment and compliance automation in AWS.
 
 ## Project Objectives
 
-- Develop a testing methodology for 10 IT general controls.
-- Define measurable pass/fail criteria and evidence requirements.
-- Perform Linux security configuration assessments using Lynis.
-- Automate two technical control tests using Python.
-- Generate machine-readable audit evidence.
+- Define testing procedures and pass/fail criteria for 10 ITGCs.
+- Perform Linux security assessments using Lynis.
+- Automate technical control testing using Bash and Python.
+- Collect and validate supporting audit evidence.
 - Document control failures, exceptions, remediation and retesting.
 
 ## Technology Stack
@@ -22,19 +21,20 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 | AWS EC2 | Cloud infrastructure |
 | Ubuntu Linux | Technical assessment environment |
 | Lynis | Security configuration assessment |
-| Python | Control testing automation |
-| Bash | Command execution and scripting |
-| JSON | Structured audit evidence |
+| Bash and Python | Control testing and evidence automation |
 | Excel | Audit working papers |
-| Git & GitHub | Version control and documentation |
-| NIST SP 800-53 Rev. 5 | Control framework mapping |
+| Git and GitHub | Version control and documentation |
+| SHA-256 | Evidence integrity validation |
+| NIST SP 800-53 Rev. 5 | Indicative control mapping |
 
-## Automated Controls
+## Key Results
 
-| Control ID | Control Description |
-|---|---|
-| AC-01 | Direct root login over SSH is disabled. |
-| LG-01 | Linux audit service is enabled and running. |
+| Assessment | Baseline | Post-remediation |
+|---|---|---|
+| AC-01 – SSH root login restriction | FAIL | PASS |
+| LG-01 – Linux audit logging | FAIL | PASS |
+| Lynis hardening index | 57 | 59 |
+| Technical findings | 2 open | 2 closed |
 
 ## Project Documentation and Deliverables
 
@@ -44,29 +44,71 @@ Inspired by the IT Compliance Specialist I role at Jabil, the project focuses on
 - [Phase 4 – Security Configuration Assessment](docs/04-security-configuration-assessment.md)
 - [Phase 5 – Automated ITGC Testing](docs/05-automated-control-testing.md)
 - [Phase 6 – Findings, Exceptions and Remediation](docs/06-findings-and-remediation.md)
+- [Phase 7 – Final Project Validation](docs/07-final-project-validation.md)
 
+## How to Reproduce the Tests
 
-## Project Status
+From the repository root on an authorized Ubuntu server with
+OpenSSH, Python, Git and Lynis available:
 
-- [x] Project planning and scope definition
-- [x] Control selection and test design
-- [x] ITGC testing workbook
-- [x] GitHub repository setup
-- [x] AWS lab provisioning
-- [x] Technical environment setup
-- [x] Security configuration assessment
-- [x] Automated control testing
-- [x] Findings, exceptions and remediation
-- [ ] Project validation and infrastructure cleanup
+```bash
+bash scripts/bash/test_ac01.sh
+bash scripts/bash/test_lg01.sh
 
-## Assessment Scope and Limitations
+python3 scripts/python/test_ac01.py
+python3 scripts/python/test_lg01.py
+```
 
-All technical testing will be conducted against personally managed lab infrastructure. Fictional enterprise data and simulated evidence will be clearly identified.
+Evaluate the existing Lynis assessment extracts:
 
-This project is intended to demonstrate practical control assurance and automation skills rather than certify an organisation's compliance.
+```bash
+bash scripts/bash/evaluate_lynis.sh evidence/raw/lynis-baseline-extract.dat
+bash scripts/bash/evaluate_lynis.sh evidence/raw/lynis-post-remediation-extract.dat
+```
+
+Live control test exit codes: 0 = PASS, 1 = FAIL, 2 = testing error.
+The Lynis evaluation script reports individual finding results.
+
+## Production Considerations
+
+In a production environment, I would implement:
+
+- Scheduled control testing and continuous monitoring.
+- Centralized and protected audit evidence storage.
+- Stronger error handling and automated exception reporting.
+- Independent change approval and remediation validation.
+
+## Scope and Limitations
+
+Ten controls were designed, but technical testing was limited to
+two selected configuration requirements on one Linux server.
+
+Historical operating effectiveness and independent design
+effectiveness were not assessed. A Lynis vulnerability warning
+remained outstanding.
+
+This project demonstrates practical control assurance rather than
+certifying organizational or CIS benchmark compliance.
 
 ## Lessons Learned
 
-Effective control automation begins with clearly defined security requirements, measurable testing criteria and reliable evidence sources.
+This project strengthened my understanding of Linux, cloud
+infrastructure, scripting and automated ITGC testing.
 
-Further technical lessons and production considerations will be documented as the project progresses.
+I learned how to translate control requirements into executable
+testing logic, independently validate security findings and
+preserve reliable audit evidence.
+
+AI-assisted learning supported my development and understanding
+of Bash and Python scripts.
+
+## Project Status
+
+- [x] Planning and control design
+- [x] AWS lab provisioning
+- [x] Technical environment setup
+- [x] Security configuration assessment
+- [x] Automated ITGC testing
+- [x] Findings, exceptions and remediation
+- [x] Final workbook and portfolio documentation
+- [ ] Infrastructure cleanup
