@@ -41,7 +41,8 @@ design and operating effectiveness test procedures,
 automated test register, evidence register, findings
 log and assessment dashboard.
 
-Assessment results remain pending technical implementation.
+Assessment results were later documented in the workbook technical testing, remediation and retesting of the two selected controls were successfully performed.
+
 
 ## Lessons Learned
 
