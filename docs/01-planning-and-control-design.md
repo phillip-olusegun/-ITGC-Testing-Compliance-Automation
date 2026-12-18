@@ -34,8 +34,6 @@ The planned automated assessments will generate structured results classified as
 
 ## Deliverable
 
-## Deliverable
-
 [ITGC Testing Workbook](../workbook/ITGC_Test_book.xlsx)
 
 The workbook contains the Risk and Control Matrix,
