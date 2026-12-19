@@ -2,7 +2,7 @@
 
 ## Objective
 
-Safely decommission the AWS lab environment while preserving
+Safely decommissioned the AWS lab environment while preserving
 project deliverables and original audit evidence.
 
 ## Activities Completed
