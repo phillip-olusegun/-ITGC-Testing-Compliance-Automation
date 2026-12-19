@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project was inspired by the requirements of the IT Compliance Specialist I role at Jabil, particularly control effectiveness testing, automated control assessments and security configuration compliance.
+This project was inspired by an IT Compliance Specialist role advertised on [Speedrun Talent Network](https://speedrun-talent-network.com/jobs/it-compliance-specialist-i-jabil-1920a477). 
 
 The objective is to combine conventional IT audit practices with technical control testing and automation within an AWS - hosted Linux environment.
 
