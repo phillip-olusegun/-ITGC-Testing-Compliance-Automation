@@ -101,8 +101,9 @@ I learned how to translate control requirements into executable
 testing logic, independently validate security findings and
 preserve reliable audit evidence.
 
-AI-assisted learning supported my development and understanding
-of Bash and Python scripts.
+I employed the use of AI tools to improve my understanding of Bash and Python, 
+validated the scripts generated against actual system state rather than
+trusting AI generated code at face value.
 
 ## Project Status
 
