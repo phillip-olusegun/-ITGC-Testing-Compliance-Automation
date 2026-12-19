@@ -22,7 +22,7 @@ An AWS EC2 instance was provisioned as a dedicated testing environment for the p
 | Development environment | VS Code Remote SSH |
 | Command-line shell | Bash |
 
-A monthly AWS budget of $5 was configured to support cost monitoring. The instance is stopped when not required to minimise unnecessary compute costs.
+A monthly AWS budget of $5 was configured to support cost monitoring. The instance will be stopped when not in use to minimise unnecessary compute costs.
 
 ## 3. Security Configuration
 
