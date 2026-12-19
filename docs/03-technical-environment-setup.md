@@ -42,7 +42,7 @@ Software availability, Python environment isolation, GitHub connectivity, reposi
 
 ## Lessons Learned
 
-This phase strengthened my practical understanding of Linux package management, SSH authentication, Git workflows, dependency isolation and secure evidence transfer.
+This phase enable me to build hands-on experience with Linux package management, SSH authentication, Git workflows, dependency isolation and secure evidence transfer.
 
 I also learned that successful technical execution does not necessarily indicate control effectiveness. For example, Lynis can complete an assessment successfully while identifying security weaknesses.
 
