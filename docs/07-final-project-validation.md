@@ -14,7 +14,7 @@ audit evidence collection and remediation within an AWS Linux environment.
 - Successfully validated remediation using automated retesting.
 - Maintained version-controlled audit evidence using Git and GitHub.
 
-## Final Results
+## Final Result
 
 | Assessment | Baseline | Post-remediation |
 |---|---|---|
