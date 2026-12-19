@@ -36,7 +36,7 @@ The automated baseline results were consistent with the independent manual asses
 - Translated ITGC requirements into executable testing logic.
 - Developed a practical understanding of variables, conditional statements, exit codes and command execution.
 - Learned to distinguish control failures from testing errors.
-- Used AI-assisted learning to understand, develop and troubleshoot Bash and Python scripts.
+- Employed the use of AI-assisted learning to understand, develop and troubleshoot Bash and Python scripts.
 
 In production, I would improve exception handling, evidence retention, centralized reporting and scheduled control monitoring.
 
