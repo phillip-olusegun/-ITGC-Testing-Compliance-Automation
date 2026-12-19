@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project, inspired by an IT Compliance Specialist role advertised on [Speedrun Talent Network](https://speedrun-talent-network.com/jobs/it-compliance-specialist-i-jabil-1920a477), combines traditional IT auditing with technical control testing, security configuration assessment and compliance automation in AWS.
+This project, inspired by an IT Compliance Specialist role advertised on [Speedrun Talent Network](https://speedrun-talent-network.com/jobs/it-compliance-specialist-i-jabil-1920a477), combines conventional IT auditing methodology with technical control testing, security configuration assessment and compliance automation in AWS.
 
 ## Project Objectives
 
