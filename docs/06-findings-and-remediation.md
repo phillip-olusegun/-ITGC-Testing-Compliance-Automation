@@ -37,7 +37,7 @@ of the technical configuration assessment.
 
 - Control failures should be supported by reliable technical evidence.
 - Configuration changes require validation before deployment.
-- Findings closure should be based on verified remediation.
+- The closure of findings should be based on verified remediation.
 - Automated retesting improves consistency and repeatability.
 
 ## Outcome
