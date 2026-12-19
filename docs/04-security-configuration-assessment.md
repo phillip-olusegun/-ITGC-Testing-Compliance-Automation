@@ -20,7 +20,7 @@ The assessment identified potential weaknesses relating to patch management, SSH
 
 - Generated a baseline security assessment using Lynis.
 - Generated and verified SHA-256 hashes of the original assessment files.
-- Used Bash commands to extract relevant machine-readable evidence.
+- Bash commands were used to extract relevant machine-readable evidence.
 - Reviewed evidence quality and maintained version history using Git.
 
 ## Independent ITGC Testing
