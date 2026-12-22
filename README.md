@@ -78,6 +78,22 @@ bash scripts/bash/evaluate_lynis.sh evidence/raw/lynis-post-remediation-extract.
 Live control test exit codes: 0 = PASS, 1 = FAIL, 2 = testing error.
 The Lynis evaluation script reports individual finding results.
 
+
+## Evidence Collection Approach
+
+- Screenshots document infrastructure provisioning, environment setup
+  and configuration validation.
+- Technical control testing is supported by timestamped Bash and Python
+  outputs and machine-readable assessment extracts.
+- SHA-256 integrity verification was performed on the original Lynis
+  assessment files and private evidence archive.
+- A [SHA-256 manifest](evidence/SHA256SUMS) was generated for all
+  16 published technical evidence files on 22 December 2026.
+  All files passed verification.
+  assessment files and private evidence archive.
+- Individual published technical evidence file hashes were not
+  recorded during the original assessment.
+  
 ## Production Considerations
 
 In a production environment, I would implement:
