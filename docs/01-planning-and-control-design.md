@@ -55,7 +55,8 @@ The planned automated assessments will generate structured results classified as
 
 ## Deliverable
 
-[ITGC Testing Workbook](../workbook/ITGC_Test_book.xlsx)
+- [ITGC Testing Workbook – Online View](workbook/README.md)
+- [ITGC Testing Workbook – Excel Download](../workbook/ITGC_Test_book.xlsx)
 
 The workbook contains the Risk and Control Matrix, design and operating effectiveness test procedures,
 automated test register, evidence register, findings

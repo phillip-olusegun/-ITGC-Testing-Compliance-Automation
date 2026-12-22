@@ -36,6 +36,7 @@ This project, inspired by an IT Compliance Specialist role advertised on [Speedr
 
 ## Project Documentation and Deliverables
 
+- [ITGC Testing Workbook – Online View](docs/workbook/README.md)
 - [Phase 1 – Planning and Control Design](docs/01-planning-and-control-design.md)
 - [Phase 2 – Lab Environment Setup](docs/02-lab-environment-setup.md)
 - [Phase 3 – Technical Environment Setup](docs/03-technical-environment-setup.md)
