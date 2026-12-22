@@ -1,7 +1,9 @@
 # Risk and control matrix
 
-Ten proposed controls; mappings are indicative, not full NIST compliance.
+Ten ITGCs selected for assessment. Two technical control requirements were tested and automated. NIST SP 800-53 mappings are indicative.
 
+
+## Control Requirements and Risk Mapping
 | ID    | Domain        | Control description                                                   | Risk                                                | Frequency           | Type                   | NIST 800-53 Rev 5   |
 |-------|---------------|-----------------------------------------------------------------------|-----------------------------------------------------|---------------------|------------------------|---------------------|
 | AC-01 | Access        | Direct root SSH login is disabled; administrators use named accounts. | Unauthorised privileged access; weak accountability | Continuous          | Preventive             | AC-6; IA-2          |
@@ -15,7 +17,9 @@ Ten proposed controls; mappings are indicative, not full NIST compliance.
 | VM-01 | Vulnerability | Vulnerabilities remediated within agreed SLAs.                        | Prolonged exposure to vulnerabilities               | Ongoing             | Corrective             | RA-5                |
 | LG-01 | Logging       | Linux audit service is enabled and running.                           | Insufficient visibility into system activity        | Continuous          | Detective              | AU-12               |
 
-| ID    | Method                            |
+
+## Control Testing Methodology
+| ID    | Planned Testing Method                           |
 |-------|-----------------------------------|
 | AC-01 | Automated (root restriction only) |
 | AC-02 | Manual                            |
