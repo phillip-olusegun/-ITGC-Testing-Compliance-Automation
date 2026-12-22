@@ -6,7 +6,7 @@ Sensitive original assessment files are retained privately.
 
 ## Evidence Collection and File References
 
-| Evidence ID | Control ID | Asset alias | Collected UTC | Source / command | Evidence file | SHA-256 |
+| Evidence ID | Control ID | Asset alias | Collected UTC | Source / command | Evidence file | SHA-256 at collection |
 |---|---|---|---|---|---|---|
 | EV-01 | AC-01 | LAB-01 | 2026-12-16 | sshd -T | [SSH baseline configuration](../../evidence/raw/ac-01-ssh-config.txt) | Not recorded |
 | EV-02 | LG-01 | LAB-01 | 2026-12-16 | dpkg-query; systemctl | [Auditd baseline status](../../evidence/raw/lg-01-auditd-status.txt) | Not recorded |
@@ -28,11 +28,20 @@ Sensitive original assessment files are retained privately.
 ### Evidence Integrity
 
 SHA-256 integrity verification was performed on the original Lynis
-assessment files and private evidence archive. Individual published
-evidence file hashes were not recorded.
+assessment files and private evidence archive.
 
-Where an exact collection time was unavailable, only the collection
-date is displayed.
+On 22 December 2026, a [SHA-256 manifest](../../evidence/SHA256SUMS)
+was generated for all 16 published technical evidence files.
+All files passed integrity verification.
+
+To reproduce the verification, run the following from the repository root:
+
+```bash
+sha256sum -c evidence/SHA256SUMS
+```
+
+The manifest establishes an integrity reference from the date of
+hash generation, not the original evidence collection date.
 
 ## Evidence Classification and Assessment Stage
 | Evidence ID   | Data type       | Assessment stage / notes        |
