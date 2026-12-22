@@ -31,8 +31,11 @@ This project, inspired by an IT Compliance Specialist role advertised on [Speedr
 |---|---|---|
 | AC-01 – SSH root login restriction | FAIL | PASS |
 | LG-01 – Linux audit logging | FAIL | PASS |
-| Lynis hardening index | 57 | 59 |
 | Technical findings | 2 open | 2 closed |
+
+The Lynis hardening index improved from 57 to 59 following
+targeted remediation of two technical control deficiencies.
+Comprehensive system hardening was outside the scope of this project.
 
 ## Project Documentation and Deliverables
 
