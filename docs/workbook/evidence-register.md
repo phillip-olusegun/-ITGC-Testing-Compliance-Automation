@@ -35,7 +35,7 @@ Where an exact collection time was unavailable, only the collection
 date is displayed.
 
 ## Evidence Classification and Assessment Stage
-| Evidence ID   | Data type       | Sanitisation / notes        |
+| Evidence ID   | Data type       | Assessment stage / notes        |
 |---------------|-----------------|-----------------------------|
 | EV-01         | Text            | Baseline                    |
 | EV-02         | Text            | Baseline                    |
