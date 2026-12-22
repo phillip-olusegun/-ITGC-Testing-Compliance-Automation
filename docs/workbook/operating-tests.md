@@ -1,7 +1,8 @@
 # Operating effectiveness testing
 
-Point-in-time technical tests; process controls require historical evidence. Record approved exceptions separately.
+Operating effectiveness testing procedures were developed for ten ITGCs. Point-in-time technical testing was performed for two selected control requirements. Historical operating effectiveness was not assessed.
 
+## Testing Procedures and Evaluation Criteria
 | ID    | Test procedure                                                                                         | Population                  | Sampling plan                                | Evidence needed                        | PASS criteria                                                           | FAIL criteria                                                         |
 |-------|--------------------------------------------------------------------------------------------------------|-----------------------------|----------------------------------------------|----------------------------------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------|
 | AC-01 | Inspect effective sshd configuration; separately inspect named-account requirement if evidence exists. | All Linux hosts             | 1 of 1 lab VM; point in time                 | sshd -T output; Lynis report           | permitrootlogin no; named accounts separately verified for full control | Root login not fully prohibited or named-account requirement violated |
@@ -15,6 +16,7 @@ Point-in-time technical tests; process controls require historical evidence. Rec
 | VM-01 | Compare discovery and closure dates; inspect rescans.                                                  | Identified vulnerabilities  | Risk-based; prioritise critical/high/overdue | Scan reports; tickets; rescan          | Sampled vulnerabilities closed within SLA                               | Overdue vulnerability                                                 |
 | LG-01 | Check systemctl is-enabled and is-active auditd.                                                       | All Linux hosts             | 1 of 1 lab VM; point in time                 | Service status; Lynis report           | enabled AND active                                                      | Missing, disabled or inactive service                                 |
 
+## Baseline Assessment Results
 | ID    | Evidence ID   | Actual observation                                           | Result     | Tester / date         | Limitations                                                                            |
 |-------|---------------|--------------------------------------------------------------|------------|-----------------------|----------------------------------------------------------------------------------------|
 | AC-01 | EV-01         | Auditd absent. Installed, enabled and active; retest passed. | FAIL       | Adam / 16 - 17 Dec 26 | Root login restriction only. Named accounts and historical effectiveness not assessed. |
@@ -27,3 +29,6 @@ Point-in-time technical tests; process controls require historical evidence. Rec
 | PM-01 |               |                                                              | NOT TESTED |                       | Historical evidence unavailable in lab; label simulations.                             |
 | VM-01 |               |                                                              | NOT TESTED |                       | Historical evidence unavailable in lab; label simulations.                             |
 | LG-01 | EV-02         | Auditd absent. Installed, enabled and active; retest passed. | FAIL       | Adam / 16 - 17 Dec 26 | Point-in-time service status only. Audit event coverage not assessed.                  |
+
+Both identified technical deficiencies were subsequently remediated
+and successfully retested. See [Automated Testing Results](automated-tests.md).
